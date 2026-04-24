@@ -277,3 +277,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/bndkts/molt-md.svg)](https://skill-history.com/bndkts/molt-md)
